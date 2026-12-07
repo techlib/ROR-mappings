@@ -2,7 +2,10 @@
 
 ## Popis sloupců
 
-Soubor `data/mapping-2026-09-30.csv` obsahuje pouze přírůstkovou dávku ke dni 30. 9. 2026 a skládá se z následujících sloupců (každý řádek představuje právě jednu organizaci):
+- Soubor `data/mapping-2026-09-30.csv` obsahuje přírůstkovou dávku národních organizací ke dni 30. 9. 2026.
+- Soubor `data/OCS-mapping-2026-07-12.csv` obsahuje přírůstkovou dávku zahraničních organizací ke dni 12. 7. 2026.
+
+Oba soubory se skládají z následujících sloupců (každý řádek představuje právě jednu organizaci):
 
 | Název sloupce | Popis                                                                                                                                                                                     |
 |:--------------|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
